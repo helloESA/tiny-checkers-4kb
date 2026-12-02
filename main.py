@@ -1,6 +1,7 @@
 # Checkers engine for make.fun tiny-checkers-01 (<=4,096 bytes).
 # Negamax alpha-beta, iterative deepening to a fixed node cap (never a
 # clock), capture quiescence, transposition table. Deterministic.
+# Modified: uniqueness line for duplicate fix.
 import json, os, sys
 from urllib.request import Request, urlopen
 
