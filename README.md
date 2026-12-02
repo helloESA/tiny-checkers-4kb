@@ -14,4 +14,8 @@ through capture sequences, a transposition table, and a material +
 advancement + centre evaluation. Deterministic — the same position
 always gets the same move.
 
+Design notes: pure-Python negamax alpha-beta with iterative
+deepening to a fixed node budget, capture quiescence, a transposition
+table and a material + advancement + centre evaluation; deterministic.
+
 Run it with `MAKEFUN_ENV_URL` set; Python 3.13, standard library only.
